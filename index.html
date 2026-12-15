@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="书架导航页">
   <meta property="og:title" content="书架导航页｜左人书架与社科书架全线路入口">
-  <meta property="og:description" content="集中收录左人书架（487 部书目 / 5,611 篇节）与社科书架（18 部可读书籍 / 914 章）的 Netlify 与 GitHub Pages 在线阅读入口。">
+  <meta property="og:description" content="集中收录左人书架与社科书架的 Netlify 与 GitHub Pages 在线阅读入口。">
   <meta property="og:url" content="https://shujia.netlify.app/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="书架导航页｜左人书架与社科书架全线路入口">
@@ -172,16 +172,6 @@
       margin: 0 auto;
       padding: 2rem 1.25rem 3rem;
     }
-    .intro-band {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-left: 4px solid var(--accent);
-      padding: 1rem 1.25rem;
-      margin-bottom: 1.5rem;
-      font-size: 0.94rem;
-      color: var(--muted);
-    }
-    .intro-band strong { color: var(--ink); }
     .shelf-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -212,11 +202,6 @@
       font-family: var(--serif-font);
       font-size: 1.48rem;
       line-height: 1.3;
-    }
-    .shelf-stats {
-      font-size: 0.84rem;
-      color: var(--accent);
-      font-weight: 700;
     }
     .shelf-desc {
       margin: 0;
@@ -273,15 +258,6 @@
       font-size: 1.05rem;
       flex: 0 0 auto;
     }
-    .sub-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem 1rem;
-      padding-top: 0.75rem;
-      border-top: 1px dashed var(--line);
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
     .note-box {
       margin-top: 1.5rem;
       padding: 0.95rem 1.2rem;
@@ -325,16 +301,11 @@
   </header>
 
   <main class="shell">
-    <section class="intro-band" aria-label="线路说明">
-      <strong>双线路互为备份：</strong>每个书架都同时部署在 <strong>Netlify（主线路）</strong> 与 <strong>GitHub Pages（备用线路）</strong>，两条线路内容自动同步；如某一线路打开较慢，可随时点击另一线路继续阅读。
-    </section>
-
     <section class="shelf-grid" aria-label="书架入口">
       <article class="shelf-card">
         <div>
           <div class="shelf-head">
             <h2>左人书架</h2>
-            <span class="shelf-stats">487 部书目 · 5,611 篇节</span>
           </div>
           <p class="shelf-desc">收录马克思、恩格斯、列宁、斯大林、毛泽东等作家的中文经典著作、选集文章与历史文献，支持在线阅读、分类检索、作家专题浏览与电子书下载。</p>
         </div>
@@ -353,11 +324,6 @@
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
-          <div class="sub-links">
-            <span>目录直达：</span>
-            <a href="https://zuorenshujia.netlify.app/catalog/" target="_blank" rel="noopener noreferrer">全部书目索引（Netlify）</a>
-            <a href="https://merryrevolution.github.io/zuoren-shelf/catalog/" target="_blank" rel="noopener noreferrer">全部书目索引（GitHub）</a>
-          </div>
         </div>
       </article>
 
@@ -365,7 +331,6 @@
         <div>
           <div class="shelf-head">
             <h2>社科书架</h2>
-            <span class="shelf-stats">18 部可读书籍 · 914 章</span>
           </div>
           <p class="shelf-desc">收录《鲁迅全集》《西方哲学史》《中国古代史》《简明世界史》《枪炮、病菌与钢铁》《垄断资本概论》、高尔基著作及当代社会调查等中文著作，支持夜间阅读与分章浏览。</p>
         </div>
@@ -384,11 +349,6 @@
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
-          <div class="sub-links">
-            <span>目录直达：</span>
-            <a href="https://shekeshujia.netlify.app/catalog/" target="_blank" rel="noopener noreferrer">全部书目索引（Netlify）</a>
-            <a href="https://merryrevolution.github.io/sheke-shelf/catalog/" target="_blank" rel="noopener noreferrer">全部书目索引（GitHub）</a>
-          </div>
         </div>
       </article>
     </section>
