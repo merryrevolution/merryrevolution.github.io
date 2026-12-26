@@ -6,16 +6,16 @@
   <meta name="theme-color" content="#f1efe7">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="jMy1dlL2yyYyoBFvbvoggvYaPfdkm5QbLfiDnkd1wqA">
-  <meta name="description" content="书架导航页集中收录左人书架与社科书架的 Netlify 主线路与 GitHub Pages 备用线路，支持在线阅读、书目检索与一键切换线路。">
+  <meta name="description" content="书架导航页集中收录左人书架与社科书架的 GitHub Pages 主线路（更新最快）与 Netlify 国内直连线路，支持在线阅读、书目检索与一键切换线路。">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="书架导航页">
   <meta property="og:title" content="书架导航页｜左人书架与社科书架全线路入口">
-  <meta property="og:description" content="集中收录左人书架与社科书架的 Netlify 与 GitHub Pages 在线阅读入口。">
+  <meta property="og:description" content="集中收录左人书架与社科书架的 GitHub Pages 主线路（更新最快）与 Netlify 国内直连线路。">
   <meta property="og:url" content="https://merryrevolution.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="书架导航页｜左人书架与社科书架全线路入口">
-  <meta name="twitter:description" content="集中收录左人书架与社科书架的 Netlify 主线路与 GitHub Pages 备用线路。">
+  <meta name="twitter:description" content="集中收录左人书架与社科书架的 GitHub Pages 主线路（更新最快）与 Netlify 国内直连线路。">
   <link rel="canonical" href="https://merryrevolution.github.io/">
   <title>书架导航页｜左人书架与社科书架全线路入口</title>
   <script type="application/ld+json">
@@ -25,7 +25,7 @@
     "name": "书架导航页",
     "url": "https://merryrevolution.github.io/",
     "inLanguage": "zh-CN",
-    "description": "左人书架与社科书架的统一入口导航页，提供 Netlify 主线路与 GitHub Pages 备用线路。"
+    "description": "左人书架与社科书架的统一入口导航页，提供 GitHub Pages 主线路（更新最快）与 Netlify 国内直连线路。"
   }
   </script>
   <script>
@@ -173,6 +173,16 @@
       margin: 0 auto;
       padding: 2rem 1.25rem 3rem;
     }
+    .route-notice {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.35rem;
+      font-size: 0.93rem;
+      color: var(--ink);
+    }
+    .route-notice strong { color: var(--accent-dark); }
     .shelf-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -269,7 +279,17 @@
     }
     .portal-footer a { color: var(--accent); }
     @media (max-width: 760px) {
-      .shelf-grid { grid-template-columns: 1fr; }
+      .route-notice {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.35rem;
+      font-size: 0.93rem;
+      color: var(--ink);
+    }
+    .route-notice strong { color: var(--accent-dark); }
+    .shelf-grid { grid-template-columns: 1fr; }
       .shell { padding: 1.35rem 1rem 2.25rem; }
       .shelf-card { padding: 1.15rem 1.1rem; }
     }
@@ -294,6 +314,9 @@
   </header>
 
   <main class="shell">
+    <p class="route-notice" role="note">
+      <strong>访问提示：</strong>建议有条件优先使用代理访问 <strong>GitHub Pages</strong> 主线路（书目与校对更新最及时、稳定）；<strong>Netlify</strong> 线路支持中国大陆直接访问，适合不便翻墙时使用，但受平台免费部署额度限制，同步更新可能会稍慢一些。
+    </p>
     <section class="shelf-grid" aria-label="书架入口">
       <article class="shelf-card">
         <div>
@@ -303,17 +326,17 @@
           <p class="shelf-desc">收录马克思、恩格斯、列宁、斯大林、毛泽东等作家的中文经典著作、选集文章与历史文献，支持在线阅读、分类检索、作家专题浏览与电子书下载。</p>
         </div>
         <div class="route-list">
-          <a class="route-btn is-primary" href="https://zuorenshujia.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <a class="route-btn is-primary" href="https://merryrevolution.github.io/zuoren-shelf/" target="_blank" rel="noopener noreferrer">
             <span class="route-main">
-              <span class="route-label">主线路 · Netlify</span>
-              <span class="route-domain">zuorenshujia.netlify.app</span>
+              <span class="route-label">主线路 · GitHub Pages（推荐，更新最快）</span>
+              <span class="route-domain">merryrevolution.github.io/zuoren-shelf</span>
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
-          <a class="route-btn" href="https://merryrevolution.github.io/zuoren-shelf/" target="_blank" rel="noopener noreferrer">
+          <a class="route-btn" href="https://zuorenshujia.netlify.app/" target="_blank" rel="noopener noreferrer">
             <span class="route-main">
-              <span class="route-label">备用线路 · GitHub Pages</span>
-              <span class="route-domain">merryrevolution.github.io/zuoren-shelf</span>
+              <span class="route-label">国内直连 · Netlify（免代理，更新可能稍慢）</span>
+              <span class="route-domain">zuorenshujia.netlify.app</span>
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
@@ -328,17 +351,17 @@
           <p class="shelf-desc">收录《鲁迅全集》《西方哲学史》《中国古代史》《简明世界史》《枪炮、病菌与钢铁》《垄断资本概论》、高尔基著作及当代社会调查等中文著作，支持夜间阅读与分章浏览。</p>
         </div>
         <div class="route-list">
-          <a class="route-btn is-primary" href="https://shekeshujia.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <a class="route-btn is-primary" href="https://merryrevolution.github.io/sheke-shelf/" target="_blank" rel="noopener noreferrer">
             <span class="route-main">
-              <span class="route-label">主线路 · Netlify</span>
-              <span class="route-domain">shekeshujia.netlify.app</span>
+              <span class="route-label">主线路 · GitHub Pages（推荐，更新最快）</span>
+              <span class="route-domain">merryrevolution.github.io/sheke-shelf</span>
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
-          <a class="route-btn" href="https://merryrevolution.github.io/sheke-shelf/" target="_blank" rel="noopener noreferrer">
+          <a class="route-btn" href="https://shekeshujia.netlify.app/" target="_blank" rel="noopener noreferrer">
             <span class="route-main">
-              <span class="route-label">备用线路 · GitHub Pages</span>
-              <span class="route-domain">merryrevolution.github.io/sheke-shelf</span>
+              <span class="route-label">国内直连 · Netlify（免代理，更新可能稍慢）</span>
+              <span class="route-domain">shekeshujia.netlify.app</span>
             </span>
             <span class="route-arrow" aria-hidden="true">→</span>
           </a>
@@ -348,9 +371,9 @@
   </main>
 
   <footer class="portal-footer" id="portal-footer">
-    <span data-mirror="gh">导航页备用地址：<a href="https://merryrevolution.github.io/" target="_blank" rel="noopener noreferrer">merryrevolution.github.io</a></span>
+    <span data-mirror="gh">导航页主地址（GitHub Pages）：<a href="https://merryrevolution.github.io/" target="_blank" rel="noopener noreferrer">merryrevolution.github.io</a></span>
     <span data-mirror="divider" aria-hidden="true"> · </span>
-    <span data-mirror="netlify">导航页主地址：<a href="https://shujia.netlify.app/" target="_blank" rel="noopener noreferrer">shujia.netlify.app</a></span>
+    <span data-mirror="netlify">导航页国内直连（Netlify）：<a href="https://shujia.netlify.app/" target="_blank" rel="noopener noreferrer">shujia.netlify.app</a></span>
   </footer>
 
   <script>
